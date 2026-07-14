@@ -35,3 +35,10 @@ The correct workflow is:
 7. Only then generate the final lecture note.
 
 The goal is to build mathematical habits, not to outsource understanding.
+
+## Lecture 1 Working Note Mode
+
+Lecture 1 is maintained as a working note first.  
+The official lecture content is reconstructed before discussion.  
+Then tutor-guided questions, my answers, corrections, and additional thoughts are added through later interactions.  
+Only after that should a polished final lecture note be generated.

@@ -13,7 +13,9 @@ It implements:
 
 The experiment illustrates a proof lesson: examples and computation can reveal logical structure, but they should not replace careful reasoning. Run this only after reconstructing the truth table manually in the guided study scaffold.
 
-It helps verify finite truth-table relationships among implication, converse, inverse, and contrapositive. It does not replace proof habits such as stating definitions, tracking assumptions, and explaining why each logical step is valid.
+It helps verify finite truth-table relationships and supports understanding implication, converse, inverse, and contrapositive. It does not replace proof habits such as stating definitions, tracking assumptions, and explaining why each logical step is valid.
+
+Use it after studying the Lecture 1 concepts and reconstructing the truth table manually.
 
 ## Run
 
