@@ -1,6 +1,6 @@
 # Logic Truth Table Experiment
 
-This experiment checks basic propositional logic relationships for two Boolean variables `P` and `Q`.
+This experiment supports MIT 6.1200J Lecture 1 learning by checking basic propositional logic relationships for two Boolean variables `P` and `Q`.
 
 It implements:
 
@@ -11,7 +11,9 @@ It implements:
 - equivalence check between implication and contrapositive;
 - non-equivalence checks for implication vs. converse and implication vs. inverse.
 
-The experiment illustrates a proof lesson: examples and computation can reveal logical structure, but a truth table is also a finite exhaustive proof for propositional formulas over finitely many variables.
+The experiment illustrates a proof lesson: examples and computation can reveal logical structure, but they should not replace careful reasoning. Run this only after reconstructing the truth table manually in the guided study scaffold.
+
+It helps verify finite truth-table relationships among implication, converse, inverse, and contrapositive. It does not replace proof habits such as stating definitions, tracking assumptions, and explaining why each logical step is valid.
 
 ## Run
 

@@ -21,3 +21,17 @@ Build the foundation for proof-based mathematical thinking in computer science.
 4. How does proof discipline support trustworthy AI and reliable systems?
 5. What mathematical habits should I build from the first week?
 
+## Lecture 1 Learning Mode
+
+Lecture 1 should not be treated as a finished summary before learning.  
+The correct workflow is:
+
+1. Read the official lecture description.
+2. Create a guided study scaffold.
+3. Watch the lecture actively.
+4. Fill in definitions, examples, truth tables, and confusions.
+5. Run the small coding experiment.
+6. Reflect on proof vs intuition vs computation.
+7. Only then generate the final lecture note.
+
+The goal is to build mathematical habits, not to outsource understanding.
