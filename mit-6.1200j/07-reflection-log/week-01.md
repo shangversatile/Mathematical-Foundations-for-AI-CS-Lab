@@ -42,3 +42,19 @@ Lecture 1 is maintained as a working note first.
 The official lecture content is reconstructed before discussion.  
 Then tutor-guided questions, my answers, corrections, and additional thoughts are added through later interactions.  
 Only after that should a polished final lecture note be generated.
+## Interaction 1 Reflection: Proof, Explanation, and Reliability
+
+The first tutor interaction clarified three distinctions:
+
+1. Proof vs explanation:
+   - proof establishes validity;
+   - explanation establishes intelligibility.
+
+2. Mathematical proof vs engineering reliability:
+   - finite tests do not prove universal claims;
+   - engineering reliability requires explicit risk, domain, uncertainty, and failure assumptions.
+
+3. Material implication vs causality:
+   - `$P \to Q$` is not a causal claim;
+   - predicate implication can often be read as a satisfaction-set inclusion;
+   - causality requires stronger structure such as intervention, counterfactual dependence, or mechanism.

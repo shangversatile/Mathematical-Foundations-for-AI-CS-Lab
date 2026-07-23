@@ -2,6 +2,20 @@
 
 This file is a reusable proof pattern library. It records methods, not official problem set answers. Each pattern should be expanded with original examples and personal mistakes over time.
 
+## Proof, Explanation, and Evidence
+
+A proof establishes validity under explicit assumptions.
+
+An explanation establishes intelligibility: it helps clarify why a result makes sense, but it may not by itself be a proof.
+
+Examples support intuition but usually do not prove universal statements.
+
+A counterexample can disprove a universal statement.
+
+Computation can test finite cases, reveal structure, or find counterexamples, but it does not automatically replace general proof.
+
+For AI and engineering systems, empirical evidence must be connected to operational domains, uncertainty, risk, and failure definitions.
+
 ## Direct Proof
 
 ### When to use
