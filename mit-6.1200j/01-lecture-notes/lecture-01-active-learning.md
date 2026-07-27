@@ -513,7 +513,7 @@ TODO
 
 ---
 
-## 11. Deep Extension: Mathematical Logic, General Logic, Explanation, and Causality
+## 11. Independent Deep Extension Module: Logic, Mathematical Logic, Philosophy, and Causality
 
 ### 11.1 Why This Extension Belongs Here
 
@@ -530,46 +530,140 @@ and causality.
 
 This extension should remain attached to Lecture 1. It should not become a separate philosophy essay.
 
-### 11.2 Proof-Theoretic View vs Model-Theoretic View
+### Interaction 2: Proof-Theoretic vs Model-Theoretic Views, with Formal Precision
 
-#### 11.2.1 Proof-Theoretic View
+Status: Tutor-Expanded / Formal Refinement Added.
 
-In a proof-theoretic view, the central question is:
+#### Core Distinction
 
-```text
-Can the conclusion be derived from the premises by valid inference rules?
-```
+The proof-theoretic judgment $\Gamma \vdash_S \varphi$ asks whether $\varphi$ can be derived from $\Gamma$ by the formal rules of a proof system $S$.
 
-Symbolically:
+The model-theoretic judgment $\Gamma \models \varphi$ asks whether every interpretation satisfying all formulas in $\Gamma$ also satisfies $\varphi$.
 
-$$\Gamma \vdash \varphi$$
+These judgments are related, but they should not be treated as the same sentence. The first concerns derivability. The second concerns semantic entailment.
 
-This means that $\varphi$ is provable from $\Gamma$.
+#### Derivability Is Relative to a Proof System
 
-The focus is on derivation, inference rules, and proof structure.
+A more precise notation is:
 
-#### 11.2.2 Model-Theoretic View
+$\Gamma \vdash_S \varphi$
 
-In a model-theoretic view, the central question is:
+This means that $\varphi$ is derivable from $\Gamma$ in the proof system $S$.
 
-```text
-Is the conclusion true in every model where the premises are true?
-```
+The proof system $S$ determines:
 
-Symbolically:
+- the formal language;
+- allowed axioms;
+- inference rules;
+- what counts as a valid proof.
 
-$$\Gamma \models \varphi$$
+Therefore, $\Gamma \vdash \varphi$ should usually be read as shorthand for derivability in some chosen or implicit proof system.
 
-This means that $\Gamma$ semantically entails $\varphi$.
+#### Object Language vs Metalanguage
 
-The focus is on interpretation, domain, truth, and satisfaction.
+The symbols $\vdash$ and $\models$ are usually metatheoretic relations. They are not formulas inside the object language.
 
-#### 11.2.3 Why Both Matter
+Object-language formulas include:
 
-Proof theory emphasizes how we reason.
-Model theory emphasizes where statements are true.
+$Human(s)$
 
-For learning MIT 6.1200J, the immediate focus is proof writing, but the model-theoretic perspective helps clarify why predicates need domains and why implications can be interpreted as set-inclusion-like relations.
+$\forall x(Human(x) \to Mortal(x))$
+
+$Mortal(s)$
+
+Metalinguistic judgments include:
+
+$\Gamma \vdash_S Mortal(s)$
+
+$\Gamma \models Mortal(s)$
+
+The object language is the formal language being studied. The metalanguage is the language used to talk about formulas, proofs, models, derivability, and semantic entailment.
+
+#### Free Variables and Variable Assignments
+
+In first-order logic, if a formula has free variables, semantic satisfaction depends not only on a model $M$, but also on a variable assignment $g$.
+
+For example:
+
+$Human(x)$
+
+has a free variable $x$. Its truth is evaluated as:
+
+$M, g \models Human(x)$
+
+If a formula has no free variables, it is a sentence. For sentences, we can write more simply:
+
+$M \models \forall x(Human(x) \to Mortal(x))$
+
+This distinction matters because predicates do not receive truth values in isolation. They receive truth values only under a domain, interpretation, and, when needed, variable assignment.
+
+#### Failure to Prove vs Non-Derivability
+
+A proof-theoretic failure can mean two different things.
+
+Weak claim:
+
+No valid proof has been given.
+
+Strong claim:
+
+No proof exists in the chosen proof system.
+
+The strong claim may be written as:
+
+$\Gamma \nvdash_S \varphi$
+
+But this is itself a metatheoretic claim and usually requires proof. Failing to find a proof is not the same as proving that no proof exists.
+
+For LLM reasoning evaluation, this distinction is essential. If a generated proof is invalid, we can conclude that the generated proof attempt failed. We cannot immediately conclude that the theorem is unprovable.
+
+#### Formalized Socrates Example
+
+Let:
+
+$\Gamma = \{\forall x(Human(x) \to Mortal(x)),\; Human(s)\}$
+
+and:
+
+$\varphi = Mortal(s)$
+
+Proof-theoretic view:
+
+$\Gamma \vdash_S Mortal(s)$
+
+A derivation can proceed by universal instantiation:
+
+$\forall x(Human(x) \to Mortal(x))$
+
+therefore:
+
+$Human(s) \to Mortal(s)$
+
+Given:
+
+$Human(s)$
+
+modus ponens gives:
+
+$Mortal(s)$
+
+Model-theoretic view:
+
+$\Gamma \models Mortal(s)$
+
+This means that every interpretation satisfying both premises must also make $Mortal(s)$ true. There is no model $M$ such that:
+
+$M \models \Gamma$
+
+and:
+
+$M \not\models Mortal(s)$
+
+#### Why Both Matter
+
+Proof theory emphasizes how we reason inside a chosen formal system. Model theory emphasizes which interpretations make statements true.
+
+For learning MIT 6.1200J, the immediate focus is proof writing, but the model-theoretic perspective helps clarify why predicates need domains, why open formulas require assignments, and why examples or fluent arguments are not automatically proofs.
 
 ### 11.3 Proof vs Explanation
 
@@ -615,11 +709,7 @@ Intuitive layer: interpretation, picture, mechanism, examples, failure modes.
 
 #### 11.4.1 Universal Claim
 
-A universal mathematical statement often has the form:
-
-$$\forall x \in D,\; P(x)$$
-
-To prove it, one must reason about arbitrary x in D, not just selected examples.
+A universal mathematical statement often has the form $\forall x \in D,\; P(x)$. To prove it, one must reason about arbitrary x in D, not just selected examples.
 
 #### 11.4.2 Finite Examples
 
@@ -633,13 +723,7 @@ This supports intuition but does not prove the universal claim.
 
 #### 11.4.3 Counterexample
 
-A counterexample has the form:
-
-$$\exists x^* \in D,\; \neg P(x^*)$$
-
-This disproves:
-
-$$\forall x \in D,\; P(x)$$
+A counterexample has the form $\exists x^* \in D,\; \neg P(x^*)$. This disproves $\forall x \in D,\; P(x)$.
 
 #### 11.4.4 Engineering Reliability
 
@@ -658,6 +742,24 @@ fallback or intervention policy.
 ```
 
 For AI systems, empirical testing is useful but incomplete unless it is connected to uncertainty, risk, and deployment assumptions.
+
+#### Model-Theoretic Model vs Machine Learning Model
+
+The word "model" has different meanings in logic and machine learning.
+
+In model theory, a model is an interpretation structure that gives meanings to symbols and truth values to formulas. It includes a domain and interpretations of constants, predicates, and functions.
+
+In machine learning, a model is usually a learned computational or statistical system, such as a classifier, predictor, neural network, language model, or policy.
+
+These two meanings can be connected in formal AI research, but they should not be confused.
+
+A model-theoretic model answers:
+
+Under this interpretation, is the formula true?
+
+A machine learning model answers:
+
+Given an input, what output does the learned system produce?
 
 ### 11.5 Material Implication vs Causality
 
@@ -683,15 +785,7 @@ or causal direction.
 
 #### 11.5.2 Predicate Implication as Set Inclusion
 
-For predicates over a domain D:
-
-$$\forall x \in D,\; P(x) \to Q(x)$$
-
-can be understood as:
-
-$$\{x \in D : P(x)\} \subseteq \{x \in D : Q(x)\}$$
-
-This is a relation between truth conditions or satisfaction sets.
+For predicates over a domain D, $\forall x \in D,\; P(x) \to Q(x)$ can be understood as $\{x \in D : P(x)\} \subseteq \{x \in D : Q(x)\}$. This is a relation between truth conditions or satisfaction sets.
 
 #### 11.5.3 Causal Claim
 
@@ -749,8 +843,9 @@ MIT 6.1200J starts with mathematical logic because computer science needs precis
 
 | Concept                 | Core Question                    | Formal Shape                             | What It Does Not Guarantee                   |
 | ----------------------- | -------------------------------- | ---------------------------------------- | -------------------------------------------- |
-| Proof                   | Does the conclusion follow?      | $\Gamma \vdash \varphi$                  | Real-world applicability outside assumptions |
+| Proof                   | Does the conclusion follow in $S$? | $\Gamma \vdash_S \varphi$                | Real-world applicability outside assumptions |
 | Semantic entailment     | Is it true in all models?        | $\Gamma \models \varphi$                 | Human interpretability                       |
+| Non-derivability       | Does no proof exist in $S$?      | $\Gamma \nvdash_S \varphi$               | That a failed proof attempt proves it        |
 | Explanation             | Why does it make sense?          | conceptual / structural account          | Formal validity                              |
 | Example                 | Does it work here?               | $P(x_i)$                                 | Universal truth                              |
 | Counterexample          | Where does it fail?              | $\exists x,\; \neg P(x)$                 | Full theory of why it fails                  |
@@ -839,9 +934,9 @@ Semantic view:  Gamma entails phi
 
 In mathematical notation:
 
-$$\Gamma \vdash \varphi$$
+$\Gamma \vdash \varphi$
 
-$$\Gamma \models \varphi$$
+$\Gamma \models \varphi$
 
 $\Gamma \vdash \varphi$ means that $\varphi$ is derivable from $\Gamma$ by formal inference rules.
 $\Gamma \models \varphi$ means that every model satisfying $\Gamma$ also satisfies $\varphi$.
@@ -879,9 +974,7 @@ If a model performs well on 1000 test samples, does that prove it is reliable?
 This answer captures an important distinction between mathematical proof, statistical evidence, and engineering reliability.
 
 A universal mathematical claim has the form:
-
-$$\forall x \in D,\; P(x)$$
-
+$\forall x \in D,\; P(x)$
 Testing finitely many samples only gives:
 
 ```text
@@ -889,9 +982,7 @@ P(x1) and P(x2) and ... and P(xn)
 ```
 
 This does not imply:
-
-$$\forall x \in D,\; P(x)$$
-
+$\forall x \in D,\; P(x)$
 A single counterexample $x^* \in D$ such that $\neg P(x^*)$ disproves the universal claim.
 
 However, engineering reliability often cannot demand absolute proof over all possible cases. Instead, it may require risk-bounded guarantees under explicit assumptions:
@@ -939,13 +1030,9 @@ universal implication can be interpreted as a set-inclusion-like relation under 
 ```
 
 For predicates over a domain `D`, the statement:
-
-$$M \models \forall x\,(P(x) \to Q(x))$$
-
+$M \models \forall x\,(P(x) \to Q(x))$
 means:
-
-$$\{x \in D : M \models P(x)\} \subseteq \{x \in D : M \models Q(x)\}$$
-
+$\{x \in D : M \models P(x)\} \subseteq \{x \in D : M \models Q(x)\}$
 That is, every object satisfying `P` also satisfies `Q`.
 
 This does not mean:
@@ -973,6 +1060,39 @@ Add this warning:
 Do not read `P -> Q` as temporal order, mechanism, intervention, or causation.
 It only says that the truth of P rules out the falsity of Q under the chosen logical semantics.
 ```
+
+
+### Interaction 2: Proof-Theoretic vs Model-Theoretic Views, with Formal Precision
+
+Status: Tutor-Expanded / Formal Refinement Added.
+
+#### Tutor question
+
+What formal refinements are needed when distinguishing $\Gamma \vdash \varphi$ from $\Gamma \models \varphi$?
+
+#### Tutor correction / expansion
+
+The notation $\Gamma \vdash \varphi$ should usually be read as shorthand for $\Gamma \vdash_S \varphi$, where $S$ is a chosen proof system. The system $S$ fixes the formal language, allowed axioms, inference rules, and proof-checking standard.
+
+The symbols $\vdash$ and $\models$ are metatheoretic relations. They are used in the metalanguage to talk about formulas, proofs, interpretations, and semantic entailment. They are not themselves ordinary object-language formulas like $Human(s)$, $\forall x(Human(x) \to Mortal(x))$, or $Mortal(s)$.
+
+For first-order formulas with free variables, satisfaction depends on both a model $M$ and a variable assignment $g$. For example, $Human(x)$ is evaluated as $M, g \models Human(x)$. Sentences, which have no free variables, can be evaluated more simply, as in $M \models \forall x(Human(x) \to Mortal(x))$.
+
+A failed proof attempt only establishes that no valid proof has been given. It does not by itself establish the stronger metatheoretic claim $\Gamma \nvdash_S \varphi$, namely that no proof exists in the chosen proof system.
+
+The word "model" also has two different uses here. A model-theoretic model is an interpretation structure for a formal language. A machine learning model is a learned computational or statistical system. These meanings can interact in AI research, but they should not be conflated.
+
+#### Formalized Socrates example
+
+Let $\Gamma = \{\forall x(Human(x) \to Mortal(x)),\; Human(s)\}$ and $\varphi = Mortal(s)$.
+
+Proof-theoretically, $\Gamma \vdash_S Mortal(s)$ because universal instantiation gives $Human(s) \to Mortal(s)$, and modus ponens with $Human(s)$ gives $Mortal(s)$.
+
+Model-theoretically, $\Gamma \models Mortal(s)$ because there is no model $M$ such that $M \models \Gamma$ and $M \not\models Mortal(s)$.
+
+#### Integrated note update
+
+The independent deep extension module now records the proof-system relativity of derivability, the object-language/metalanguage distinction, free-variable satisfaction under assignments, the difference between failed proof attempts and non-derivability, and the distinction between model-theoretic models and machine learning models.
 
 ---
 

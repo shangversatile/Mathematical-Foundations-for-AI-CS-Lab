@@ -58,3 +58,13 @@ The first tutor interaction clarified three distinctions:
    - `$P \to Q$` is not a causal claim;
    - predicate implication can often be read as a satisfaction-set inclusion;
    - causality requires stronger structure such as intervention, counterfactual dependence, or mechanism.
+
+## Interaction 2 Formal Refinement
+
+This refinement clarified that:
+
+- $\Gamma \vdash \varphi$ is usually shorthand for $\Gamma \vdash_S \varphi$, derivability in a chosen proof system $S$.
+- $\vdash$ and $\models$ are metatheoretic relations, not object-language formulas.
+- first-order formulas with free variables require variable assignments for semantic satisfaction;
+- failing to give a proof is weaker than proving non-derivability;
+- model-theoretic models and machine learning models use the word "model" differently.
