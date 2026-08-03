@@ -12,16 +12,17 @@ Representation and Mechanism Learning in Real-World Dynamic Systems
 
 ## Current Mainline
 
-当前课程主线是两门 MIT 课程：
+当前课程主线与支持文档包括两门 linear algebra / matrix methods 课程，以及 MIT 6.1200J course documentation：
 
-| Course | Role | Learning Weight |
+| Course Documentation | Role | Status / Weight |
 | --- | --- | --- |
-| MIT 18.06 Linear Algebra | 查漏补缺，不按完整讲次重刷 | 20%-30% |
 | MIT 18.065 Matrix Methods in Data Analysis, Signal Processing, and Machine Learning | 主课程，用来连接矩阵方法与数据、信号、机器学习 | 70%-80% |
+| MIT 18.06 Linear Algebra | 查漏补缺，不按完整讲次重刷 | 20%-30% |
+| MIT 6.1200J Mathematics for Computer Science | course documentation for proof/discrete mathematics，支撑严密陈述、proof patterns、induction、graphs、counting 和 discrete probability | Support track |
 
-18.06 负责补齐 subspaces、orthogonality、least squares、eigenvalues、positive definite matrices、SVD 等基础缺口。18.065 是当前主线，围绕 SVD/PCA、low-rank structure、optimization、statistics、signal processing、graphs 和 deep learning 中的 matrix methods 展开。
+18.065 是当前矩阵方法主线。18.06 负责补齐 subspaces、orthogonality、least squares、eigenvalues、positive definite matrices、SVD 等基础缺口。MIT 6.1200J course documentation 与两门线代相关课程一起维护在 `courses/` 下，用来支撑 proof maturity、formal modeling 和 reliable AI 所需的离散推理能力。
 
-`courses/MIT-6.1200J-Mathematics-for-Computer-Science/` 是可继续更新的 proof/discrete mathematics 支持轨道；`courses/Probability-Upgrade-Track/` 是后续 probability 基础轨道。二者不作为当前线性代数主线，但统一保留在 `courses/` 下。
+`courses/Probability-Upgrade-Track/` 是后续 probability 基础轨道，不作为当前主线课程。
 
 ## Workflow
 
