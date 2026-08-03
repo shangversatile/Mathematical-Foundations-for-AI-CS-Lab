@@ -1,10 +1,10 @@
 # MIT 6.1200J Mathematics for Computer Science
 
-This directory is the first-phase mainline of the repository. The course is used as a structured path for building proof maturity, discrete reasoning, induction and invariant thinking, recurrence and asymptotic reasoning, graph foundations, counting, and discrete probability.
+This directory is a preserved proof and discrete mathematics foundation track. It was the original first-phase mainline of the repository, but the current mainline has moved to MIT 18.06 and MIT 18.065 for linear algebra and matrix methods. The existing notes and experiments are retained because they contain real learning artifacts and still support proof maturity, discrete reasoning, induction, invariant thinking, graph foundations, counting, and discrete probability.
 
-## Course Role
+## Current Role
 
-MIT 6.1200J Mathematics for Computer Science is treated here as a bridge between formal mathematics and computer science research habits. The goal is not only to learn facts about discrete structures, but to practice how top CS students turn definitions into claims, claims into proofs, and proofs into reusable reasoning patterns.
+MIT 6.1200J is now treated as a supporting foundation rather than the active course mainline. The goal is not only to learn facts about discrete structures, but to practice turning definitions into claims, claims into proofs, and proofs into reusable reasoning patterns.
 
 ## Core Modules
 
@@ -69,5 +69,5 @@ python -m pytest
 
 ## Long-Term Research Connections
 
-This course supports later work in trustworthy ML, reliable AI systems, AI systems / MLSys, LLM evaluation, reasoning agents, representation analysis, causal reliability, and AI for Science by strengthening the foundations needed to reason about structure, invariants, uncertainty, graphs, algorithms, and failure modes.
+This course supports later work in trustworthy ML, reliable AI systems, AI systems / MLSys, LLM evaluation, reasoning agents, representation analysis, causal reliability, and AI for Science by strengthening the foundations needed to reason about structure, invariants, uncertainty, graphs, algorithms, and failure modes. For the current repository phase, linear algebra and matrix methods are maintained under `courses/`.
 

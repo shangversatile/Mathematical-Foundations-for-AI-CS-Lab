@@ -1,77 +1,63 @@
 # Mathematical Foundations for AI / CS Lab
 
-This repository is a long-term learning and research lab for mathematical foundations in computer science and AI. It is not a course-solution archive, a checklist of solved assignments, or a place to collect loose resources. Its purpose is to build proof maturity, formal modeling discipline, conceptual intuition, small executable experiments, and research-oriented reflection.
+这个仓库是一个长期维护的数学与 AI/CS 基础学习实验室。它不是课程摘要仓库，也不是作业答案库；核心目标是把线性代数、矩阵方法、计算直觉和研究问题连接起来，逐步服务于真实动态系统中的表示与机制学习。
 
-The first phase follows:
+长期研究方向：
 
 ```text
-MIT 6.1200J Mathematics for Computer Science, Spring 2024
+Representation and Mechanism Learning in Real-World Dynamic Systems
 ```
 
-The later upgrade path is reserved for probability as a language for uncertainty, inference, reliable AI systems, calibration, conformal prediction, causal reasoning, and stochastic modeling.
+重点支撑的研究主题包括 representation learning、dynamic systems、time-series、spatiotemporal modeling、graph methods、representation drift 和 reliable AI。
 
-## Why Start With MIT 6.1200J
+## Current Mainline
 
-Formal proof is not only an exam skill. It trains the ability to state assumptions, define objects, reason from definitions, identify hidden constraints, and distinguish evidence from proof. These habits are central to trustworthy ML, reliable AI systems, MLSys, LLM evaluation, reasoning agents, representation analysis, causal reliability, and AI for Science.
+当前课程主线是两门 MIT 课程：
 
-Discrete mathematics is not isolated "basic math." It is the language underneath algorithms, graph models, causal graphs, state machines, invariant reasoning, counting arguments, probabilistic reasoning, and many parts of machine learning theory. A weak discrete foundation makes later research ideas look intuitive but hard to verify.
+| Course | Role | Learning Weight |
+| --- | --- | --- |
+| MIT 18.06 Linear Algebra | 查漏补缺，不按完整讲次重刷 | 20%-30% |
+| MIT 18.065 Matrix Methods in Data Analysis, Signal Processing, and Machine Learning | 主课程，用来连接矩阵方法与数据、信号、机器学习 | 70%-80% |
 
-Every topic in this repository should preserve four layers:
+18.06 负责补齐 subspaces、orthogonality、least squares、eigenvalues、positive definite matrices、SVD 等基础缺口。18.065 是当前主线，围绕 SVD/PCA、low-rank structure、optimization、statistics、signal processing、graphs 和 deep learning 中的 matrix methods 展开。
 
-- Formal definition: the exact mathematical object and assumptions.
-- Intuitive interpretation: what the object means and why it matters.
-- Implementation insight: whether the idea can be simulated, tested, visualized, or checked by a small program.
-- Research connection: how the idea appears in AI, CS, reliability, systems, causality, or representation learning.
+已有的 `mit-6.1200j/` 和 `probability-upgrade-track/` 保留为早期 proof/discrete mathematics 与后续 probability 基础轨道，不再作为当前线性代数主线。
 
-## How This Serves AI / CS / PhD Preparation
+## Workflow
 
-This lab is designed to support research preparation rather than short-term course completion. The expected outcome is not a pile of notes, but a durable reasoning system:
+每个主题按以下流程推进：
 
-- write precise definitions before using them;
-- separate examples from proofs;
-- recognize proof patterns across topics;
-- translate intuition into formal claims;
-- use computation to inspect structure without replacing proof;
-- connect course mathematics to algorithms, systems, ML theory, and reliability;
-- build public GitHub artifacts that show original reasoning, not copied answers.
+1. 看官方视频或阅读材料。
+2. 通过交互提问澄清定义、几何图像和计算意义。
+3. 更新对应主题笔记，而不是为每讲创建空文件。
+4. 更新集中式 concept card。
+5. 完成精选习题或自检题，记录考察点与推导。
+6. 建立研究连接，区分课程事实、数学基础、研究连接和进一步推断。
 
-## Learning Principles
+## Repository Map
 
-1. State the object before proving a property about it.
-2. Track assumptions explicitly.
-3. Explain the proof strategy before writing proof details.
-4. Keep intuition and formalism connected, but do not confuse them.
-5. Use code experiments for exploration, sanity checks, and counterexample search.
-6. Reflect on mistakes as evidence about missing definitions or weak strategies.
-7. Avoid publishing official problem set solutions or copied student solutions.
+- [MIT 18.06 Linear Algebra](courses/MIT-18.06-Linear-Algebra/README.md)
+- [MIT 18.065 Matrix Methods](courses/MIT-18.065-Matrix-Methods/README.md)
+- [Matrix Methods for Representation Learning](projects/matrix-methods-for-representation-learning/README.md)
+- [Templates](templates/lecture-note-template.md)
+- [Academic integrity note](templates/academic-integrity-note.md)
+- [MIT 6.1200J preserved track](mit-6.1200j/README.md)
+- [Probability upgrade track](probability-upgrade-track/README.md)
 
-## Current Course Mainline
+## Current Stage
 
-- Course: MIT 6.1200J Mathematics for Computer Science, Spring 2024
-- Current phase: proof-based discrete mathematics foundation
-- Initial focus: logic, predicates, sets, proof structure, induction, invariants, and small verification experiments
+当前阶段：初始化线性代数与 matrix methods 主线。建议从 18.065 Lecture 1 开始，同时用 18.06 的 subspaces、projection、least squares 和 SVD 模块做定点补课。
 
-## Later Probability Upgrade
+## Formula Style
 
-The `probability-upgrade-track/` directory is intentionally small. It is a placeholder for a later probability phase after the proof and discrete mathematics foundation becomes stable.
+行内公式使用 `$...$`，并在中文或英文文本两侧保留自然空格，例如矩阵 $A\in\mathbb{R}^{m\times n}$ 表示一个线性映射。块级公式优先使用独占行的 `$$`：
 
-Candidate directions include applied probability, uncertainty modeling, stochastic processes, calibration, conformal prediction, causal reasoning, and reliability analysis for AI systems.
+$$
+A = U\Sigma V^T
+$$
+
+不要使用反斜杠圆括号或反斜杠方括号作为公式定界符。复杂推导不要放入 Markdown 表格；如 GitHub 对复杂公式渲染不稳定，再考虑使用 fenced `math` block。详细写法以 [lecture note template](templates/lecture-note-template.md) 为准。
 
 ## Academic Integrity
 
-This repository does not publish official assignment solutions. Problem set notes should record personal attempts, mistakes, abstractions, proof patterns, and reflection. Official course materials should be cited when used. Public GitHub value should come from original notes, derivations, coding experiments, and research connections.
-
-See `shared-templates/academic-integrity-note.md` for the repository-level policy.
-
-## Progress
-
-| Area | Status | Notes |
-| --- | --- | --- |
-| Repository structure | Initialized | Clean first-phase MIT 6.1200J lab structure |
-| Course positioning | Drafted | Research-oriented framing |
-| Lecture notes | Template ready | Start with Lecture 1 |
-| Proof pattern library | Initial draft | No official problem set solutions |
-| Coding experiments | First experiment added | Logic truth table and implication checks |
-| Problem set reflections | Template ready | Reflection only, no full official answers |
-| Probability upgrade | Placeholder only | Expand after core foundation stabilizes |
-
+本仓库不公开完整官方作业答案，不复制学生答案，不把课程材料伪装成原创内容。习题文件只记录个人尝试、考察点、推导策略、常见错误和研究连接。

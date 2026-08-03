@@ -1,6 +1,6 @@
 # Probability Upgrade Track
 
-This track is reserved for a later probability upgrade after the first MIT 6.1200J phase.
+This track is reserved for a later probability upgrade. It is not the current mainline; the current mainline is MIT 18.06 plus MIT 18.065 under `courses/`.
 
 Candidate resources may include:
 
@@ -9,5 +9,5 @@ Candidate resources may include:
 
 The goal is not to repeat undergraduate probability, but to strengthen probability as a language for uncertainty, inference, stochastic processes, reliable AI systems, calibration, conformal prediction, and causal reasoning.
 
-This track should be expanded only after the core proof and discrete mathematics foundation becomes stable.
+This track should be expanded only after the linear algebra and matrix methods mainline becomes stable enough to support probabilistic modeling, uncertainty, drift, and reliable AI questions.
 

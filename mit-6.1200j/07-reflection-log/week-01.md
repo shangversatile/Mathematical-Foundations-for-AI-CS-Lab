@@ -55,7 +55,7 @@ The first tutor interaction clarified three distinctions:
    - engineering reliability requires explicit risk, domain, uncertainty, and failure assumptions.
 
 3. Material implication vs causality:
-   - `$P \to Q$` is not a causal claim;
+   - $P \to Q$ is not a causal claim;
    - predicate implication can often be read as a satisfaction-set inclusion;
    - causality requires stronger structure such as intervention, counterfactual dependence, or mechanism.
 
