@@ -59,7 +59,7 @@ The priority is depth over breadth: definitions, proof structure, mistakes, reus
 
 ## 9. Expected final outcomes
 
-By the end of the first phase, I should have:
+By the end of the MIT 6.1200J support track, I should have:
 
 - a clear library of proof patterns;
 - lecture notes that preserve formal definitions and intuition;
