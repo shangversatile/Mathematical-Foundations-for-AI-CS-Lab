@@ -1,6 +1,6 @@
 # MIT 6.1200J Mathematics for Computer Science
 
-This directory is a preserved proof and discrete mathematics foundation track. It was the original first-phase mainline of the repository, but the current mainline has moved to MIT 18.06 and MIT 18.065 for linear algebra and matrix methods. The existing notes and experiments are retained because they contain real learning artifacts and still support proof maturity, discrete reasoning, induction, invariant thinking, graph foundations, counting, and discrete probability.
+This course directory lives under `courses/` and is a preserved proof and discrete mathematics foundation track. It was the original first-phase mainline of the repository, but the current mainline has moved to MIT 18.06 and MIT 18.065 for linear algebra and matrix methods. The existing notes and experiments are retained because they contain real learning artifacts and still support proof maturity, discrete reasoning, induction, invariant thinking, graph foundations, counting, and discrete probability.
 
 ## Current Role
 

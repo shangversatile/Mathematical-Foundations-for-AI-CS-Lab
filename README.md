@@ -21,7 +21,7 @@ Representation and Mechanism Learning in Real-World Dynamic Systems
 
 18.06 负责补齐 subspaces、orthogonality、least squares、eigenvalues、positive definite matrices、SVD 等基础缺口。18.065 是当前主线，围绕 SVD/PCA、low-rank structure、optimization、statistics、signal processing、graphs 和 deep learning 中的 matrix methods 展开。
 
-已有的 `mit-6.1200j/` 和 `probability-upgrade-track/` 保留为早期 proof/discrete mathematics 与后续 probability 基础轨道，不再作为当前线性代数主线。
+已有的 `courses/MIT-6.1200J-Mathematics-for-Computer-Science/` 和 `courses/Probability-Upgrade-Track/` 保留为早期 proof/discrete mathematics 与后续 probability 基础轨道，不再作为当前线性代数主线。所有课程型学习轨道统一放在 `courses/` 下。
 
 ## Workflow
 
@@ -36,13 +36,19 @@ Representation and Mechanism Learning in Real-World Dynamic Systems
 
 ## Repository Map
 
+Courses:
+
+- [Courses index](courses/README.md)
 - [MIT 18.06 Linear Algebra](courses/MIT-18.06-Linear-Algebra/README.md)
 - [MIT 18.065 Matrix Methods](courses/MIT-18.065-Matrix-Methods/README.md)
+- [MIT 6.1200J preserved track](courses/MIT-6.1200J-Mathematics-for-Computer-Science/README.md)
+- [Probability upgrade track](courses/Probability-Upgrade-Track/README.md)
+
+Projects and templates:
+
 - [Matrix Methods for Representation Learning](projects/matrix-methods-for-representation-learning/README.md)
 - [Templates](templates/lecture-note-template.md)
 - [Academic integrity note](templates/academic-integrity-note.md)
-- [MIT 6.1200J preserved track](mit-6.1200j/README.md)
-- [Probability upgrade track](probability-upgrade-track/README.md)
 
 ## Current Stage
 

@@ -361,7 +361,7 @@ TODO
 Existing experiment:
 
 ```text
-mit-6.1200j/05-coding-experiments/logic-truth-table/
+courses/MIT-6.1200J-Mathematics-for-Computer-Science/05-coding-experiments/logic-truth-table/
 ```
 
 This experiment can help test finite truth-table relationships among implication, converse, inverse, and contrapositive.
@@ -454,7 +454,7 @@ TODO
 After I complete this guided study file, the final lecture note should be generated separately as:
 
 ```text
-mit-6.1200j/01-lecture-notes/lecture-01-predicates-sets-proofs.md
+courses/MIT-6.1200J-Mathematics-for-Computer-Science/01-lecture-notes/lecture-01-predicates-sets-proofs.md
 ```
 
 The final note should only be created after I fill in:

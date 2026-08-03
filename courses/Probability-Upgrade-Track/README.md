@@ -1,6 +1,6 @@
 # Probability Upgrade Track
 
-This track is reserved for a later probability upgrade. It is not the current mainline; the current mainline is MIT 18.06 plus MIT 18.065 under `courses/`.
+This course-support track lives under `courses/` and is reserved for a later probability upgrade. It is not the current mainline; the current mainline is MIT 18.06 plus MIT 18.065 under `courses/`.
 
 Candidate resources may include:
 

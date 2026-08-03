@@ -862,7 +862,7 @@ MIT 6.1200J starts with mathematical logic because computer science needs precis
 Reference:
 
 ```text
-mit-6.1200j/05-coding-experiments/logic-truth-table/
+courses/MIT-6.1200J-Mathematics-for-Computer-Science/05-coding-experiments/logic-truth-table/
 ```
 
 ### 12.2 What It Demonstrates
@@ -876,7 +876,7 @@ The code verifies a finite propositional truth table, but it does not replace th
 ### 12.4 Commands
 
 ```powershell
-cd C:\Users\lenovo\Desktop\UCSD\Mathematical-Foundations-for-AI-CS-Lab\mit-6.1200j\05-coding-experiments\logic-truth-table
+cd C:\Users\lenovo\Desktop\UCSD\Mathematical-Foundations-for-AI-CS-Lab\courses\MIT-6.1200J-Mathematics-for-Computer-Science\05-coding-experiments\logic-truth-table
 python src\truth_table.py
 python -m pytest
 ```
@@ -1137,7 +1137,7 @@ The polished final note should only be created after:
 Final note target:
 
 ```text
-mit-6.1200j/01-lecture-notes/lecture-01-predicates-sets-proofs.md
+courses/MIT-6.1200J-Mathematics-for-Computer-Science/01-lecture-notes/lecture-01-predicates-sets-proofs.md
 ```
 
 Do not create this file yet.
