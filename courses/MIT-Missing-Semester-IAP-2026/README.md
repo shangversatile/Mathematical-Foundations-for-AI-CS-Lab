@@ -74,7 +74,7 @@ nvidia-smi
 
 | Lecture | Date | Official topic | Repository role | Status |
 | --- | --- | --- | --- | --- |
-| 1 | 2026-01-12 | Course Overview + Introduction to the Shell | 建立 terminal / shell / program / process / filesystem / streams / composition 的基础模型 | Learning |
+| 1 | 2026-01-12 | Course Overview + Introduction to the Shell | 建立 terminal / shell / program / process / filesystem / streams / composition 的基础模型 | Notes complete; exercises pending |
 | 2 | 2026-01-13 | Command-line Environment | 远程、持久、可恢复的命令行工作流入口 | Not started |
 | 3 | 2026-01-14 | Development Environment and Tools | editor、开发工具与研究代码书写环境 | Not started |
 | 4 | 2026-01-15 | Debugging and Profiling | 诊断失败、定位性能瓶颈和建立实验调试习惯 | Not started |

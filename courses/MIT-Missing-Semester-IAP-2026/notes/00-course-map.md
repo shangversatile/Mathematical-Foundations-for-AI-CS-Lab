@@ -14,7 +14,7 @@ Research capability
 
 | Lecture | Official topic | Practical capability | Research connection | Status |
 | --- | --- | --- | --- | --- |
-| 2026-01-12 | Course Overview + Introduction to the Shell | program composition, filesystem navigation, streams, redirection, pipes, shell scripting basics | dataset / experiment automation, log capture, command-line literacy for research infrastructure | Learning |
+| 2026-01-12 | Course Overview + Introduction to the Shell | program composition, filesystem navigation, streams, redirection, pipes, shell scripting basics | dataset / experiment automation, log capture, command-line literacy for research infrastructure | Notes complete; exercises pending |
 | 2026-01-13 | Command-line Environment | remote and persistent workflows, terminal multiplexing, sessions, job control | GPU servers, long-running training jobs, recoverable experiments | Not started |
 | 2026-01-14 | Development Environment and Tools | editor, language tooling, navigation, build/test loops | research coding speed, code reading, implementation iteration | Not started |
 | 2026-01-15 | Debugging and Profiling | diagnose failures, inspect runtime behavior, measure bottlenecks | ML debugging, slow experiment diagnosis, memory/performance investigation | Not started |

@@ -84,7 +84,7 @@ Projects and templates:
 
 ## Current Stage
 
-当前阶段：数学主线结构已完成初始整理。学习建议从 18.065 Lecture 1 开始，同时用 18.06 的 subspaces、projection、least squares 和 SVD 模块做定点补课。工具链侧新增 Missing Semester IAP 2026，当前只进入 Lecture 1：Course Overview + Introduction to the Shell；不为后续讲次提前创建空壳笔记。
+当前阶段：数学主线结构已完成初始整理。学习建议从 18.065 Lecture 1 开始，同时用 18.06 的 subspaces、projection、least squares 和 SVD 模块做定点补课。工具链侧新增 Missing Semester IAP 2026，Lecture 1：Course Overview + Introduction to the Shell 的主笔记已完成，练习待真实动手推进；不为后续讲次提前创建空壳笔记。
 
 ## Formula Style
 

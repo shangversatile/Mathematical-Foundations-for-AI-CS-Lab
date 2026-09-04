@@ -14,7 +14,7 @@
 
 | Track | Role | Status |
 | --- | --- | --- |
-| [The Missing Semester of Your CS Education — IAP 2026](MIT-Missing-Semester-IAP-2026/README.md) | practical CS tooling track，补齐 Unix shell、development environment、debugging、Git、packaging、reproducibility、agentic coding、engineering communication 和 code quality | Lecture 1 learning |
+| [The Missing Semester of Your CS Education — IAP 2026](MIT-Missing-Semester-IAP-2026/README.md) | practical CS tooling track，补齐 Unix shell、development environment、debugging、Git、packaging、reproducibility、agentic coding、engineering communication 和 code quality | Lecture 1 notes complete; exercises pending |
 
 ## Reserved Foundation Track
 
