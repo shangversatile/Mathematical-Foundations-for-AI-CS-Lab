@@ -12,7 +12,7 @@ Representation and Mechanism Learning in Real-World Dynamic Systems
 
 ## Current Mainline
 
-当前课程主线与支持文档包括两门 linear algebra / matrix methods 课程，以及 MIT 6.1200J course documentation：
+当前课程主线与支持文档包括两门 linear algebra / matrix methods 课程，以及 MIT 6.1200J course documentation。工具链能力单独维护为 CS Tooling & Research Workflow Track，不改变数学主线定位。
 
 | Course Documentation | Role | Status / Weight |
 | --- | --- | --- |
@@ -24,6 +24,24 @@ Representation and Mechanism Learning in Real-World Dynamic Systems
 
 `courses/Probability-Upgrade-Track/` 是后续 probability 基础轨道，不作为当前主线课程。
 
+## CS Tooling & Research Workflow Track
+
+### The Missing Semester of Your CS Education — IAP 2026
+
+[The Missing Semester of Your CS Education — IAP 2026](courses/MIT-Missing-Semester-IAP-2026/README.md) 负责补齐传统 CS 教育中经常被默认、但对真实开发和研究极其重要的工具能力，包括：
+
+- Unix shell；
+- command-line environment；
+- development tools；
+- debugging and profiling；
+- Git；
+- packaging and reproducibility；
+- agentic coding；
+- engineering communication；
+- code quality。
+
+它不是数学主线，也不是 operating systems、computer architecture 或完整 software engineering 课程。它服务于后续 ML / AI research workflow：在 Linux GPU server、Python/ML environment、Git/GitHub、benchmark、training logs、batch data processing、experiment automation、debugging/profiling、reproducible research pipeline 和 coding agents 中建立可组合、可调试、可复现的实践基础。
+
 ## Workflow
 
 每个主题按以下流程推进：
@@ -34,6 +52,7 @@ Representation and Mechanism Learning in Real-World Dynamic Systems
 4. 更新集中式 concept card。
 5. 完成精选习题或自检题，记录考察点与推导。
 6. 建立研究连接，区分课程事实、数学基础、研究连接和进一步推断。
+7. 对工具链课程，优先记录 command semantics、input/output、exit status、是否修改文件、组合方式、失败模式，以及何时应该从 shell 迁移到 Python。
 
 ## Repository Map
 
@@ -44,6 +63,18 @@ Courses:
 - [MIT 18.065 Matrix Methods](courses/MIT-18.065-Matrix-Methods/README.md)
 - [MIT 6.1200J proof/discrete support track](courses/MIT-6.1200J-Mathematics-for-Computer-Science/README.md)
 - [Probability upgrade track](courses/Probability-Upgrade-Track/README.md)
+- [MIT Missing Semester IAP 2026 CS tooling track](courses/MIT-Missing-Semester-IAP-2026/README.md)
+
+Compact structure:
+
+```text
+courses/
+├── MIT-18.06-Linear-Algebra/
+├── MIT-18.065-Matrix-Methods/
+├── MIT-6.1200J-Mathematics-for-Computer-Science/
+├── Probability-Upgrade-Track/
+└── MIT-Missing-Semester-IAP-2026/
+```
 
 Projects and templates:
 
@@ -53,7 +84,7 @@ Projects and templates:
 
 ## Current Stage
 
-当前阶段：课程结构已完成初始整理。学习建议从 18.065 Lecture 1 开始，同时用 18.06 的 subspaces、projection、least squares 和 SVD 模块做定点补课。
+当前阶段：数学主线结构已完成初始整理。学习建议从 18.065 Lecture 1 开始，同时用 18.06 的 subspaces、projection、least squares 和 SVD 模块做定点补课。工具链侧新增 Missing Semester IAP 2026，当前只进入 Lecture 1：Course Overview + Introduction to the Shell；不为后续讲次提前创建空壳笔记。
 
 ## Formula Style
 
